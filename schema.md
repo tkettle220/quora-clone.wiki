@@ -71,3 +71,5 @@
 | question_id     | integer   | not null indexed, foreign_key  |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+* will need to add join table for like bonus
