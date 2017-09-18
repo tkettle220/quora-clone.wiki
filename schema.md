@@ -58,6 +58,7 @@
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
 | name            | string    | not null                       |
+| description     | string    | not null                       |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
