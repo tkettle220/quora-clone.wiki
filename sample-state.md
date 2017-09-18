@@ -40,8 +40,7 @@
     comments: {
       1: {
         id: 1,
-        body: "Nothing is particularly hard if you divide it into small jobs. - Henry Ford
-",
+        body: "Nothing is particularly hard if you divide it into small jobs. - Henry Ford",
         question_id: 2,
         author_id: 23,
         likes: -4,
