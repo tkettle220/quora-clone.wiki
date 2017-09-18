@@ -73,4 +73,4 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* will need to add join table for like bonus
+* will need to add join table for like bonus, as well as a like row for anything that is likeable
