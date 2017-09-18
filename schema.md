@@ -14,6 +14,7 @@
 | updated_at      | datetime  | not null                  |
 
 **questions**
+
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
@@ -25,6 +26,7 @@
 * author_id references users
 
 **answers**
+
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
@@ -37,6 +39,7 @@
 * author_id references users
 
 **comments**
+
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
@@ -45,10 +48,12 @@
 | author_id       | integer   | not null, indexed, foreign_key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
 * answer_id should be replaced with columns for a polymorphic association and a commentable module
 * author_id references users
 
 **topics**
+
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
@@ -57,6 +62,7 @@
 | updated_at      | datetime  | not null                       |
 
 **topic/question join table**
+
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
