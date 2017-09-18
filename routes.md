@@ -12,6 +12,7 @@
 
 ### `questions`
 + `GET /api/questions` - returns relevant questions (filtered by `data`/`params`)
+   + params will affect whether questions are returned by searching with keywords, or returned to populate a user's feed based on user's session token
 + `GET /api/questions/:id` - returns question
 + `POST /api/questions` - creates a question
 + `PATCH /api/questions/:id` - edit a question
