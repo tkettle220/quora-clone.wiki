@@ -10,21 +10,25 @@
         author_id: 11,
         likes: 12,
         // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: 0
+        current_user_likes: 0,
+        topics: []
       },
       2: {
         id: 2,
         body: "As a programmer, what is your favorite motto?",
         author_id: 25,
         likes: 45,
-        current_user_likes: 1
+        current_user_likes: 1,
+        topics: []
+
       },
       3: {
         id: 3,
         body: "Is a magnetic field of 10^20 Tesla possible?",
         author_id: 25,
         likes: 16,
-        current_user_likes: 1
+        current_user_likes: 1,
+        topics: [1]
       }
     },
     answers: {
@@ -56,7 +60,7 @@
       },
     },
    topics: {
-      4: {
+      1: {
         id: 1,
         name: "Time(physics)",
         description: "Concepts, theories, descriptions, and accounts of "time". This is not a topic for cell phone programming, twitter, or other tangentially-related questions.",
