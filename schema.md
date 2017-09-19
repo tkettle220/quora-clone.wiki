@@ -6,6 +6,8 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, indexed         |
 | username        | string    | not null, indexed, unique |
+| firstname       | string    | not null                  |
+| lastname        | string    | not null,                 |
 | email           | string    | not null, indexed, unique |
 | pro_pic_url     | string    | not null                  |
 | password_digest | string    | not null                  |
