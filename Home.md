@@ -2,7 +2,7 @@ Welcome to the quora-clone wiki!
 
 # Quora Proposal
 
-[Quora Heroku]() (this link doesn't work yet :p)
+[Quora Heroku](https://quera-fullstack-project.herokuapp.com/) (this link works now!)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
