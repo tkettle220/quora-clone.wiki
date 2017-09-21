@@ -20,7 +20,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
-| body            | string    | not null,                      |
+| body            | text      | not null,                      |
 | author_id       | integer   | not null, indexed, foreign_key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
@@ -32,7 +32,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
-| body            | string    | not null                       |
+| body            | text      | not null                       |
 | question_id     | integer   | not null indexed, foreign_key  |
 | author_id       | integer   | not null, indexed, foreign_key |
 | created_at      | datetime  | not null                       |
@@ -45,7 +45,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
-| body            | string    | not null                       |
+| body            | text      | not null                       |
 | answer_id       | integer   | not null indexed, foreign_key  |
 | author_id       | integer   | not null, indexed, foreign_key |
 | created_at      | datetime  | not null                       |
@@ -60,7 +60,7 @@
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, indexed              |
 | name            | string    | not null                       |
-| description     | string    | not null                       |
+| description     | text      | not null                       |
 | num_followers   | integer   | not null                       |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
