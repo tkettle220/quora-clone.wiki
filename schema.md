@@ -65,7 +65,17 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-**topic/question join table**
+**topics/questions join table**
+
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, indexed              |
+| topic_id        | integer   | not null indexed, foreign_key  |
+| question_id     | integer   | not null indexed, foreign_key  |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+**topics/users join table**
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
