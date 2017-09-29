@@ -1,8 +1,8 @@
 Welcome to the quora-clone wiki!
 
-# Quora Proposal
+# Quera Proposal
 
-[Quora Heroku](https://quera-fullstack-project.herokuapp.com/)
+[Quera Heroku](https://quera-fullstack-project.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
@@ -10,5 +10,3 @@ Welcome to the quora-clone wiki!
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
-
-
